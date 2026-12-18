@@ -1,4 +1,4 @@
-# TaskMate — Student Collaboration & Task Management Application
+# TaskMate
 
 TaskMate is a Tkinter desktop application backed by a multi-client TCP server and SQLite database.
 
